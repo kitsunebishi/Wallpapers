@@ -1,5 +1,5 @@
 (async () => {
-    const limit = 389
+    const limit = 450
     const addImage = async (line) => {
         const imgs = document.getElementById('imgs')
 
