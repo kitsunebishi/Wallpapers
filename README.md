@@ -1,6 +1,6 @@
 # Wallpapers by kitsunebishi
 
-![wallpapers](https://img.shields.io/badge/wallpapers-450-black?style=flat-square)
+![wallpapers](https://img.shields.io/badge/wallpapers-473-black?style=flat-square)
 ![resolution](https://img.shields.io/badge/resolution-4K-blue?style=flat-square)
 ![format](https://img.shields.io/badge/format-PNG%20%2F%20JPG-lightgrey?style=flat-square)
 ![license](https://img.shields.io/badge/license-free%20to%20use-green?style=flat-square)
