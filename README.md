@@ -5,7 +5,7 @@
 ![format](https://img.shields.io/badge/format-PNG%20%2F%20JPG-lightgrey?style=flat-square)
 ![license](https://img.shields.io/badge/license-free%20to%20use-green?style=flat-square)
 
-A curated collection of 450 wallpapers, most in 4K resolution.
+A curated collection of 473 wallpapers, most in 4K resolution.
 <p>
   <img src="walls.jpg" width="500">
 </p>
