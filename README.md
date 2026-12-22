@@ -7,7 +7,7 @@
 
 A curated collection of 389 wallpapers, most in 4K resolution.
 <p>
-  <img src="https://user-images.githubusercontent.com/71463874/117343081-53329880-ae7a-11eb-9f1e-d8b68f1560b9.jpg" width="500">
+  <img src="https://user-images.githubusercontent.com/walls.jpg" width="500">
 </p>
 
 ---
@@ -458,7 +458,7 @@ Click any section to expand and browse.
 <a href="images/366.jpg"><img src="images/366.jpg" width="250"></a>
 <a href="images/367.jpg"><img src="images/367.jpg" width="250"></a>
 <a href="images/368.jpg"><img src="images/368.jpg" width="250"></a>
-<a href="images/369.jpg"><img src="images/369.jpg" width="250"></a>
+<a href="images/369a.jpg"><img src="images/369.jpg" width="250"></a>
 <a href="images/370.jpg"><img src="images/370.jpg" width="250"></a>
 <a href="images/371.jpg"><img src="images/371.jpg" width="250"></a>
 <a href="images/372.jpg"><img src="images/372.jpg" width="250"></a>
