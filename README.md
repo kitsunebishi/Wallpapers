@@ -7,7 +7,7 @@
 
 A curated collection of 389 wallpapers, most in 4K resolution.
 <p>
-  <img src="https://user-images.githubusercontent.com/walls.jpg" width="500">
+  <img src="walls.jpg" width="500">
 </p>
 
 ---
