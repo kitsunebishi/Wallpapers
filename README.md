@@ -1,11 +1,11 @@
 # Wallpapers by kitsunebishi
 
-![wallpapers](https://img.shields.io/badge/wallpapers-389-black?style=flat-square)
+![wallpapers](https://img.shields.io/badge/wallpapers-473-black?style=flat-square)
 ![resolution](https://img.shields.io/badge/resolution-4K-blue?style=flat-square)
 ![format](https://img.shields.io/badge/format-PNG%20%2F%20JPG-lightgrey?style=flat-square)
 ![license](https://img.shields.io/badge/license-free%20to%20use-green?style=flat-square)
 
-A curated collection of 450 wallpapers, most in 4K resolution.
+A curated collection of 473 wallpapers, most in 4K resolution.
 <p>
   <img src="walls.jpg" width="500">
 </p>
@@ -482,4 +482,17 @@ Click any section to expand and browse.
 <a href="images/386.jpg"><img src="images/386.jpg" width="250"></a>
 <a href="images/387.jpg"><img src="images/387.jpg" width="250"></a>
 <a href="images/388.jpg"><img src="images/388.jpg" width="250"></a>
+</details>
+
+<details>
+<summary>Wallpapers 389 - 397</summary>
+<a href="images/380.jpg"><img src="images/389.jpg" width="250"></a>
+<a href="images/381.jpg"><img src="images/390.jpg" width="250"></a>
+<a href="images/382.jpg"><img src="images/391.jpg" width="250"></a>
+<a href="images/383.jpg"><img src="images/392.jpg" width="250"></a>
+<a href="images/384.jpg"><img src="images/393.jpg" width="250"></a>
+<a href="images/385.jpg"><img src="images/394.jpg" width="250"></a>
+<a href="images/386.jpg"><img src="images/395.jpg" width="250"></a>
+<a href="images/387.jpg"><img src="images/396.jpg" width="250"></a>
+<a href="images/388.jpg"><img src="images/397.jpg" width="250"></a>
 </details>
